@@ -7,7 +7,6 @@ Trabalhamos com medicamentos, dermocosméticos, suplementos, produtos ortopédic
 Na Cuidar+, acreditamos que saúde não é apenas tratar sintomas, mas prevenir, orientar e estar presente. Por isso, oferecemos:
 
 - Atendimento farmacêutico personalizado
-- Avaliação de pressão e testes rápidos
 - Orientação sobre uso correto de medicamentos
 - Espaço organizado, acessível e humanizado
 
